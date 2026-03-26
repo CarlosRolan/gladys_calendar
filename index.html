@@ -1,136 +1,28 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Calendario Abril</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: flex-start;
-      background: #f3f3f3;
-      font-family: Arial, sans-serif;
-      padding: 20px;
-    }
-
-    .calendar-wrapper {
-      position: relative;
-      width: 900px;
-      max-width: 100%;
-    }
-
-    .calendar-bg {
-      width: 100%;
-      display: block;
-    }
-
-    .day-input {
-      position: absolute;
-      border: none;
-      outline: none;
-      background: transparent;
-      resize: none;
-      padding: 8px;
-      font-size: 14px;
-      color: #333;
-      overflow: auto;
-    }
-
-    .day-input::placeholder {
-      color: rgba(80, 80, 80, 0.45);
-    }
-
-    .day-input:focus {
-      background: rgba(255, 255, 255, 0.15);
-      border-radius: 10px;
-    }
-  </style>
+  <title>April Calendar</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <main class="calendar-page">
+    <section class="calendar-container">
+      <h1 class="calendar-title">APRIL</h1>
 
-   
-  <div class="calendar-wrapper">
-     <img src="background.png" alt="Calendario abril" class="calendar-bg" />
+      <div class="weekdays">
+        <div>MONDAY</div>
+        <div>TUESDAY</div>
+        <div>WEDNESDAY</div>
+        <div>THURSDAY</div>
+        <div>FRIDAY</div>
+      </div>
 
-    <!-- Fila 1 -->
-    <textarea class="day-input" placeholder="1"
-      style="left: 39.5%; top: 18.7%; width: 12.8%; height: 11%;"></textarea>
+      <div id="calendar-grid" class="calendar-grid"></div>
+    </section>
+  </main>
 
-    <textarea class="day-input" placeholder="2"
-      style="left: 58.1%; top: 18.7%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="3"
-      style="left: 73.2%; top: 18.7%; width: 12.8%; height: 11%;"></textarea>
-
-    <!-- Fila 2 -->
-    <textarea class="day-input" placeholder="6"
-      style="left: 10.2%; top: 31.2%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="7"
-      style="left: 25.4%; top: 31.2%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="8"
-      style="left: 39.5%; top: 31.2%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="9"
-      style="left: 58.1%; top: 31.2%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="10"
-      style="left: 73.2%; top: 31.2%; width: 12.8%; height: 11%;"></textarea>
-
-    <!-- Fila 3 -->
-    <textarea class="day-input" placeholder="13"
-      style="left: 10.2%; top: 43.8%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="14"
-      style="left: 25.4%; top: 43.8%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="15"
-      style="left: 39.5%; top: 43.8%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="16"
-      style="left: 58.1%; top: 43.8%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="17"
-      style="left: 73.2%; top: 43.8%; width: 12.8%; height: 11%;"></textarea>
-
-    <!-- Fila 4 -->
-    <textarea class="day-input" placeholder="20"
-      style="left: 10.2%; top: 56.6%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="21"
-      style="left: 25.4%; top: 56.6%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="22"
-      style="left: 39.5%; top: 56.6%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="23"
-      style="left: 58.1%; top: 56.6%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="24"
-      style="left: 73.2%; top: 56.6%; width: 12.8%; height: 11%;"></textarea>
-
-    <!-- Fila 5 -->
-    <textarea class="day-input" placeholder="27"
-      style="left: 10.2%; top: 69.1%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="28"
-      style="left: 25.4%; top: 69.1%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="29"
-      style="left: 39.5%; top: 69.1%; width: 12.8%; height: 11%;"></textarea>
-
-    <textarea class="day-input" placeholder="30"
-      style="left: 58.1%; top: 69.1%; width: 12.8%; height: 11%;"></textarea>
-  </div>
-
+  <script src="script.js"></script>
 </body>
 </html>
