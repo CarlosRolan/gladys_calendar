@@ -37,7 +37,7 @@ function createDayCard(dayNumber, color) {
 
   const textarea = document.createElement("textarea");
   textarea.className = "day-input";
-  textarea.placeholder = "Write here...";
+  //textarea.placeholder = "Write here...";
   textarea.dataset.day = dayNumber;
 
   const savedText = localStorage.getItem(`april-day-${dayNumber}`);
