@@ -2,7 +2,7 @@ const calendarGrid = document.getElementById("calendar-grid");
 const calendarTitle = document.querySelector(".calendar-title");
 
 const monthName = "MARCH";
-const daysInMonth = 31;
+const daysInMonth = 30;
 const startColumn = 3; // 1 = Monday, 2 = Tuesday, 3 = Wednesday...
 
 const cardColors = ["blue", "yellow", "pink", "purple"];
